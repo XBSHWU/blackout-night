@@ -1,0 +1,76 @@
+{
+  "wallHeight": 3,
+  "wallThickness": 0.2,
+  "bounds": { "minX": -12, "maxX": 12, "minZ": -8.5, "maxZ": 8.5 },
+  "start": { "x": -5.2, "z": -6.6, "yawDegrees": 112, "pitchDegrees": -16 },
+  "rooms": [
+    { "id": "classA", "name": "教室 A", "minX": -12, "maxX": -4, "minZ": -8.5, "maxZ": -1.5 },
+    { "id": "classB", "name": "教室 B", "minX": -4, "maxX": 4, "minZ": -8.5, "maxZ": -1.5 },
+    { "id": "science", "name": "理科室", "minX": 4, "maxX": 12, "minZ": -8.5, "maxZ": -1.5 },
+    { "id": "corridor", "name": "走廊", "minX": -12, "maxX": 12, "minZ": -1.5, "maxZ": 1.5 },
+    { "id": "classC", "name": "教室 C", "minX": -12, "maxX": -4, "minZ": 1.5, "maxZ": 8.5 },
+    { "id": "office", "name": "辦公室", "minX": -4, "maxX": 4, "minZ": 1.5, "maxZ": 8.5 },
+    { "id": "storage", "name": "儲藏室", "minX": 4, "maxX": 12, "minZ": 1.5, "maxZ": 8.5 }
+  ],
+  "walls": [
+    {
+      "axis": "x", "at": -8.5, "from": -12, "to": 12,
+      "openings": [
+        { "type": "window", "center": -10, "width": 2, "bottom": 1, "top": 2.4 },
+        { "type": "window", "center": -6, "width": 2, "bottom": 1, "top": 2.4 },
+        { "type": "window", "center": -2, "width": 2, "bottom": 1, "top": 2.4 },
+        { "type": "window", "center": 2, "width": 2, "bottom": 1, "top": 2.4 },
+        { "type": "window", "center": 6, "width": 2, "bottom": 1, "top": 2.4 },
+        { "type": "window", "center": 10, "width": 2, "bottom": 1, "top": 2.4 }
+      ]
+    },
+    {
+      "axis": "x", "at": 8.5, "from": -12, "to": 12,
+      "openings": [
+        { "type": "window", "center": -10, "width": 2, "bottom": 1, "top": 2.4 },
+        { "type": "window", "center": -6, "width": 2, "bottom": 1, "top": 2.4 },
+        { "type": "window", "center": -2, "width": 2, "bottom": 1, "top": 2.4 },
+        { "type": "window", "center": 2, "width": 2, "bottom": 1, "top": 2.4 },
+        { "type": "window", "center": 6, "width": 2, "bottom": 1, "top": 2.4 },
+        { "type": "window", "center": 10, "width": 2, "bottom": 1, "top": 2.4 }
+      ]
+    },
+    {
+      "axis": "x", "at": -1.5, "from": -12, "to": 12,
+      "openings": [
+        { "type": "door", "room": "classA", "side": -1, "slide": -1, "center": -5.1, "width": 1.2, "bottom": 0, "top": 2.1 },
+        { "type": "door", "room": "classB", "side": -1, "slide": -1, "open": true, "center": 2.9, "width": 1.2, "bottom": 0, "top": 2.1 },
+        { "type": "door", "room": "science", "side": -1, "slide": 1, "center": 5.2, "width": 1.2, "bottom": 0, "top": 2.1 }
+      ]
+    },
+    {
+      "axis": "x", "at": 1.5, "from": -12, "to": 12,
+      "openings": [
+        { "type": "door", "room": "classC", "side": 1, "slide": -1, "center": -5.1, "width": 1.2, "bottom": 0, "top": 2.1 },
+        { "type": "door", "room": "office", "side": 1, "slide": -1, "center": 2.9, "width": 1.2, "bottom": 0, "top": 2.1 },
+        { "type": "door", "room": "storage", "side": 1, "slide": -1, "center": 10.5, "width": 1.2, "bottom": 0, "top": 2.1 }
+      ]
+    },
+    { "axis": "z", "at": -12, "from": -8.5, "to": 8.5, "openings": [] },
+    {
+      "axis": "z", "at": 12, "from": -8.5, "to": 8.5,
+      "openings": [{ "type": "gate", "center": 0, "width": 2, "bottom": 0, "top": 2.3 }]
+    },
+    {
+      "axis": "z", "at": -4, "from": -8.5, "to": -1.5,
+      "openings": [{ "type": "door", "side": -1, "slide": 1, "center": -7.4, "width": 1.2, "bottom": 0, "top": 2.1 }]
+    },
+    {
+      "axis": "z", "at": 4, "from": -8.5, "to": -1.5,
+      "openings": [{ "type": "door", "side": -1, "slide": 1, "center": -7.4, "width": 1.2, "bottom": 0, "top": 2.1 }]
+    },
+    {
+      "axis": "z", "at": -4, "from": 1.5, "to": 8.5,
+      "openings": [{ "type": "door", "side": -1, "slide": -1, "center": 7.4, "width": 1.2, "bottom": 0, "top": 2.1 }]
+    },
+    {
+      "axis": "z", "at": 4, "from": 1.5, "to": 8.5,
+      "openings": [{ "type": "door", "side": -1, "slide": -1, "center": 7.4, "width": 1.2, "bottom": 0, "top": 2.1 }]
+    }
+  ]
+}

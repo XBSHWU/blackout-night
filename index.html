@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>停電夜</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="vignette"></div>
+    <div id="danger"></div>
+
+    <div id="hud" hidden>
+      <div id="crosshair"></div>
+      <div id="battery" role="meter" aria-label="手電筒電量" aria-valuemin="0" aria-valuemax="100">
+        <span id="battery-label">手電筒</span>
+        <span id="battery-shell"><span id="battery-fill"></span></span>
+      </div>
+      <div id="fuses"></div>
+      <div id="prompt" hidden><kbd>E</kbd> <span id="prompt-text"></span></div>
+      <div id="hint" role="status"></div>
+    </div>
+
+    <div id="lids" hidden><i></i><i></i></div>
+    <div id="skip" hidden><kbd>空白鍵</kbd> 略過</div>
+    <div id="fade"></div>
+
+    <main id="menu" class="scenic">
+      <h1>停電夜</h1>
+      <p id="message">放學後你在教室裡睡著了。醒來時整間學校一片漆黑，大門鎖著，而且不只有你在這裡。
+
+這裡是 3 樓。每層樓各有 1 個保險絲，找齊後到 1 樓恢復電力，從大門逃出去。牠也會走樓梯：仔細聽牠的腳步聲是在同一層，還是在樓上、樓下。聽到心跳就別跑，找個櫃子躲起來。</p>
+      <button id="start" disabled>載入中…</button>
+      <div id="sound">
+        <label for="volume">音量</label>
+        <input id="volume" type="range" min="0" max="100" step="5" aria-describedby="sound-note" />
+        <span id="sound-note">戴上耳機，才聽得出牠在左邊還是右邊</span>
+      </div>
+      <dl>
+        <div><dt>WASD</dt><dd>移動</dd></div>
+        <div><dt>滑鼠</dt><dd>轉視角</dd></div>
+        <div><dt>Shift</dt><dd>奔跑（很吵）</dd></div>
+        <div><dt>E</dt><dd>互動、躲進櫃子</dd></div>
+        <div><dt>F</dt><dd>手電筒</dd></div>
+        <div><dt>Esc</dt><dd>暫停</dd></div>
+      </dl>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+backup/
+.claude/
+
+# Made again by `npm run models`
+blender/out/
+__pycache__/
+
+# Raw output that names folders on the computer it was made on
+docs/step3-simulation-results.txt
